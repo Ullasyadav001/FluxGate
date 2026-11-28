@@ -1,0 +1,4 @@
+serviceAccountKey.json
+*.bin
+targets.txt
+*.exe
