@@ -1,4 +1,4 @@
-# FluxGate — High-Throughput Distributed API Gateway & Rate Limiter
+DEMO # FluxGate — High-Throughput Distributed API Gateway & Rate Limiter
 
 A low-latency reverse proxy, atomic Redis Lua rate limiter, and circuit breaker built in **Go**, featuring real-time rule synchronization via **Firebase Firestore**.
 
